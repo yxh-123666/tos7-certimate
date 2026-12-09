@@ -1,0 +1,181 @@
+[zh-cn]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate 是一款自托管的 SSL 证书管理工具。它通过 Let's Encrypt 等 ACME 服务申请证书，用可视化工作流把证书部署到服务器、CDN 和各类云服务，并在到期前自动续期。"
+release_note = "1. 首次发布。"
+important = "默认管理员账号 admin@certimate.fun，密码 1234567890，首次登录后请立即修改。数据目录保存着证书和云服务商凭据，请注意备份并妥善保管。本应用为社区打包，与 Certimate 官方无关；Certimate 是开源软件，遵循 MIT 许可证。"
+
+[zh-hk]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate 是一款自託管的 SSL 憑證管理工具。它透過 Let's Encrypt 等 ACME 服務申請憑證，用視覺化工作流程把憑證部署到伺服器、CDN 和各類雲端服務，並在到期前自動續期。"
+release_note = "1. 首次發佈。"
+important = "預設管理員帳號 admin@certimate.fun，密碼 1234567890，首次登入後請立即修改。資料目錄儲存著憑證和雲端服務商憑據，請注意備份並妥善保管。本應用為社群打包，與 Certimate 官方無關；Certimate 是開源軟件，遵循 MIT 授權條款。"
+
+[en-us]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."
+
+[ko-kr]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."
+
+[ja-jp]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."
+
+[de-de]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."
+
+[fr-fr]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."
+
+[it-it]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."
+
+[es-es]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."
+
+[hu-hu]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."
+
+[pl-pl]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."
+
+[tr-tr]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."
+
+[ru-ru]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."
+
+[pt-pt]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."
+
+[cs-cz]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."
+
+[da-dk]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."
+
+[nl-nl]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."
+
+[nb-no]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."
+
+[sv-se]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."
+
+[el-gr]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."
+
+[ro-ro]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."
+
+[th-th]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."
+
+[vi-vn]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."
+
+[id-id]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."
+
+[ar-sa]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."
+
+[he-il]
+name = "Certimate"
+auth = "yyy"
+descript = "Certimate is a self-hosted SSL certificate manager. It requests certificates through ACME providers such as Let's Encrypt, deploys them to servers, CDNs and cloud services with visual workflows, and renews them automatically before they expire."
+release_note = "1. Initial release."
+important = "Default administrator: admin@certimate.fun with password 1234567890. Change both right after the first login. The data folder holds your certificates and provider credentials, so back it up and keep it private. Community package, not affiliated with the Certimate project. Certimate is open-source software under the MIT license."

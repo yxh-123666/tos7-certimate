@@ -1,0 +1,25 @@
+version: "3.8"
+
+services:
+  yyy-certimate:
+    image: certimate/certimate:v0.4.39
+    container_name: yyy-certimate
+    restart: unless-stopped
+    user: "1000:1000"
+    volumes:
+      - /Volume1/DockerAppData/yyy-certimate/data:/app/pb_data
+    ports:
+      - "18090:8090"
+    environment:
+      - TZ=${TZ:-Asia/Shanghai}
+    healthcheck:
+      test: ["CMD-SHELL","wget -q -O /dev/null http://127.0.0.1:8090/api/health || exit 1"]
+      interval: 30s
+      timeout: 10s
+      retries: 3
+      start_period: 60s
+
+x-app-meta:
+  web:
+    port: 18090
+    protocol: http
